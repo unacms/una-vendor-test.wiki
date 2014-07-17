@@ -74,9 +74,17 @@ TODO: page-result.png image goes here
 
 Everything works, except one thing - language keys aren't translated, so they are in language file, but not loaded into the system, here is the situation where Developer module can help, go to:  
 Studio > Developer > Polyglot > click 'Restore' button for 'Test' module  
-After languages are recompiled, reload the the page we just created, it should look like this:
+After languages are recompiled, reload the page we just created, it should look like this:
 
 TODO: page-result-final.png image goes here
+
+Now the page works, but it will disappear when we uninstall the module, so we need to add it to installation file. Developer module can help with it as well - select newly created page in Developer Page Builder and click 'Export Page' button:
+
+TODO: page-export.png image goes here
+
+Get code from 'Adding to database' area and insert it to the end of `install/sql/enable.sql` file, code from 'Removing from database' goes into `install/sql/disable.sql` file. 
+
+After installation files are updated you can safely enable/disable or even install/uninstall module without loosing just created page.
 
 
 
