@@ -5,7 +5,7 @@ It's better to have a look at [Dolphin U module structure](https://github.com/bo
 
 ## Page creation
 
-Almost every visible page in user side consists of blocks which can be arranged in studio. Every block on the page is of particular type, for now the following page block types are available:
+Almost every visible page in user side consists of blocks which can be arranged in Studio. Every block on the page is of particular type, for now the following page block types are available:
 
 - **raw:** HTML block
 - **html:** HTML block
@@ -29,7 +29,7 @@ function serviceTest ()
 It just displays language string the number of times specified in module settings, by default 3 times. We will use it to add service block to newly created page.
 
 To help you create pages (and other DB things) for modules there is **Developer** module. Go to:  
-Studio > Developer > select Page Builder in left vertical menu > click 'Add New Page'  
+_Studio > Developer > select Page Builder in left vertical menu > click 'Add New Page'_  
 In opened popup enter the following values:
 
 ![Dolphin U page add](https://github.com/boonex/dolphin-vendor-test/raw/master/images/page-add.png)
@@ -47,8 +47,8 @@ In opened popup enter the following values:
 
 Translation for above language keys must be added as well, to the lang file in the module folder: `install/langs/en.xml`. Let's call it `Test` for both language keys.
 
-Then we will add service block for our serviceTest method in our module:  
-Click 'Add blocks' > Skeletons > select 'Service' block > click 'Add to Page'  
+Then we will add service block for our `serviceTest` method in our module:  
+_Click 'Add blocks' > Skeletons > select 'Service' block > click 'Add to Page'_  
 
 ![Dolphin U add page block](https://raw.githubusercontent.com/boonex/dolphin-vendor-test/master/images/block-add.png)
 
@@ -73,7 +73,7 @@ Now we can test the result by clicking on 'View Page' button, something like thi
 ![Dolphin U ready page preview](https://raw.githubusercontent.com/boonex/dolphin-vendor-test/master/images/page-result.png)
 
 Everything works, except one thing - language keys aren't translated, so they are in language file, but not loaded into the system, here is the situation where Developer module can help, go to:  
-Studio > Developer > Polyglot > click 'Restore' button for 'Test' module  
+_Studio > Developer > Polyglot > click 'Restore' button for 'Test' module_  
 After languages are recompiled, reload the page we just created, it should look like this:
 
 ![Dolphin U final page view](https://raw.githubusercontent.com/boonex/dolphin-vendor-test/master/images/page-result-final.png)
