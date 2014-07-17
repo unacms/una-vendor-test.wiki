@@ -1,6 +1,6 @@
-After installation this module has no any functionality in user side and only one simple setting in studio, let's add something to it.
+After installation, this module has no any functionality in user side and only one simple setting in studio, let's add something to it.
 
-It's better to have a look at [Dolphin U module structure](https://github.com/boonex/dolphin/wiki/Directories-structure#module-structure) before proceeding further.
+It's better to have a look at [Dolphin U module structure](https://github.com/boonex/dolphin/wiki/Directories-structure#module-structure) before the start.
 
 
 ## Page creation
@@ -32,7 +32,7 @@ To help you create pages (and other DB things) for modules there is **Developer*
 Studio > Developer > select Page Builder in left vertical menu > click 'Add New Page'  
 In opened popup enter the following values:
 
-TODO: page-add.png image goes here
+![Dolphin U page add](https://github.com/boonex/dolphin-vendor-test/raw/master/images/page-add.png)
 
 **Name:** `vnd_test_main` - internal page name  
 **Module:** `Test` - module, the page belongs to  
@@ -50,11 +50,11 @@ Translation for above language keys must be added as well, to the lang file in t
 Then we will add service block for our serviceTest method in our module:  
 Click 'Add blocks' > Skeletons > select 'Service' block > click 'Add to Page'  
 
-TODO: block-add.png image goes here
+![Dolphin U add page block](https://raw.githubusercontent.com/boonex/dolphin-vendor-test/master/images/block-add.png)
 
 And edit just added block by clicking on it and enter the following values in the popup:
 
-TODO: block-edit.png image goes here
+![Dolphin U edit page block](https://raw.githubusercontent.com/boonex/dolphin-vendor-test/master/images/block-edit.png)
 
 **Name:** `vnd_test_main` - page name the block belongs to (it should be set automatically)  
 **Module:** `Test` - module the block belongs to (it should be set automatically)  
@@ -70,22 +70,21 @@ Translation for `_vnd_test_page_block_phrase` language key should be added the s
 
 Now we can test the result by clicking on 'View Page' button, something like this should be shown:
 
-TODO: page-result.png image goes here
+![Dolphin U ready page preview](https://raw.githubusercontent.com/boonex/dolphin-vendor-test/master/images/page-result.png)
 
 Everything works, except one thing - language keys aren't translated, so they are in language file, but not loaded into the system, here is the situation where Developer module can help, go to:  
 Studio > Developer > Polyglot > click 'Restore' button for 'Test' module  
 After languages are recompiled, reload the page we just created, it should look like this:
 
-TODO: page-result-final.png image goes here
+![Dolphin U final page view](https://raw.githubusercontent.com/boonex/dolphin-vendor-test/master/images/page-result-final.png)
 
 Now the page works, but it will disappear when we uninstall the module, so we need to add it to installation file. Developer module can help with it as well - select newly created page in Developer Page Builder and click 'Export Page' button:
 
-TODO: page-export.png image goes here
+![Dolphin U export page to SQL query](https://raw.githubusercontent.com/boonex/dolphin-vendor-test/master/images/page-export.png)
 
 Get code from 'Adding to database' area and insert it to the end of `install/sql/enable.sql` file, code from 'Removing from database' goes into `install/sql/disable.sql` file. 
 
 After installation files are updated you can safely enable/disable or even install/uninstall module without loosing just created page.
-
 
 
 
