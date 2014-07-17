@@ -1,10 +1,3 @@
-After installation, this module has no any functionality in user side and only one simple setting in studio, let's add something to it.
-
-It's better to have a look at [Dolphin U module structure](https://github.com/boonex/dolphin/wiki/Directories-structure#module-structure) before the start.
-
-
-## Page creation
-
 Almost every visible page in user side consists of blocks which can be arranged in Studio. Every block on the page is of particular type, for now the following page block types are available:
 
 - **raw:** HTML block
