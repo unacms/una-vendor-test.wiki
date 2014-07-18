@@ -60,6 +60,12 @@ Activate just added menu in the grid.
 
 Export menu to enable.sql and disable.sql files by clicking 'Export' button for the new menu in the grid and copy&paste SQL instructions from the popup.
 
+However one more additional manual SQL query may be required to insert into install/sql/disable.sql file because menu items can be copied to other menu sets:
+
+```sql
+DELETE FROM `sys_menu_sets` WHERE `module` = 'vnd_test';
+```
+
 Reload newly added language strings:  
 _Studio > Developer > Polyglot > click 'Restore' button for 'Test' module_  
 
@@ -73,4 +79,5 @@ _Studio > Developer > Page Builder > Test > select 'Test' page > click 'Add Bloc
 
 Also it's better to move menu box to the top of page.
 
+Since we added new block to the page, we need to re-export page into enable.sql and disable.sql files and replace old export code with new one to make menu block here by default after module install.
 
