@@ -40,7 +40,7 @@ After both (or more) items are added it should look like this:
 
 ![Dolphin U page add](https://github.com/boonex/dolphin-vendor-test/raw/master/images/menu-items-grid.png)
 
-Now we can create menu with this set of items. Go to:
+Now we can create menu with this set of items. Go to:  
 _Studio > Developer > Select menu builder in the left vertical menu > Menus > click 'Add New Menu' Button_
 
 Enter the following values:
