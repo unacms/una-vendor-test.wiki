@@ -18,7 +18,7 @@ Enter the following values in the popup:
 **Title:** `_vnd_test_menu_set_actions` - menu set title to show in Studio (translated as 'Test Actions')  
 **Deletable:** _no_  
 
-Then click "0 items" link for just added menu set. There are menu items for our set there, since we have just added new set, there is no any item, so let's add some. Click "Add New Item" button and enter the following in popup:
+Then click "0 items" link for just added menu set. There are menu items for our set there, since we have just added new set, there is no any item, so let's add some. Click "Add New Item" button and enter the following in the popup:
 
 ![Dolphin U page add](https://github.com/boonex/dolphin-vendor-test/raw/master/images/menu-item-add.png)
 
