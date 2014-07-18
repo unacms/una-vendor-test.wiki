@@ -77,8 +77,12 @@ Now the page works, but it will disappear when we uninstall the module, so we ne
 
 Get code from 'Adding to database' area and insert it to the end of `install/sql/enable.sql` file, code from 'Removing from database' goes into `install/sql/disable.sql` file. 
 
-After installation files are updated you can safely enable/disable or even install/uninstall module without loosing just created page.
+However one more additional manual SQL query may be required to insert into `install/sql/disable.sql` file for situations when page block was copied to other pages, they can be identified by module name:
+```sql
+DELETE FROM `sys_pages_blocks` WHERE `module` = 'vnd_test';
+```
 
+After installation files are updated you can safely enable/disable or even install/uninstall module without loosing just created page.
 
 
 
