@@ -56,11 +56,11 @@ Enter the following values:
 **Class Name:** *[leave empty]* - class name for custom menu behaviour  
 **Class File:** *[leave empty]* - class file with path for above class  
 
+Just after adding menu - activate it in the grid.
+
 Almost everything is done, only some last steps are needed.
 
 ***
-
-Activate just added menu in the grid.
 
 Export menu to enable.sql and disable.sql files by clicking 'Export' button for the new menu in the grid and copy&paste SQL instructions from the popup.
 
