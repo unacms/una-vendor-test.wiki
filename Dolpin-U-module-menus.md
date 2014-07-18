@@ -11,7 +11,7 @@ _Studio > Developer > Select menu builder in the left vertical menu > Sets > cli
 
 Enter the following values in the popup:
 
-![Dolphin U page add](https://github.com/boonex/dolphin-vendor-test/raw/master/images/menu-set-add.png) 
+![Dolphin U menu set add](https://github.com/boonex/dolphin-vendor-test/raw/master/images/menu-set-add.png) 
 
 **Module:** `Test` - our module name  
 **Set:** `vnd_test_actions` - internal menu set name  
@@ -20,7 +20,7 @@ Enter the following values in the popup:
 
 Then click "0 items" link for just added menu set. There are menu items for our set there, since we have just added new set, there is no any item, so let's add some. Click "Add New Item" button and enter the following in the popup:
 
-![Dolphin U page add](https://github.com/boonex/dolphin-vendor-test/raw/master/images/menu-item-add.png)
+![Dolphin U adding menu item](https://github.com/boonex/dolphin-vendor-test/raw/master/images/menu-item-add.png)
 
 **Module:** `Test` - our module name (should be set automatically)  
 **Set:** `vnd_test_actions` - menu set the item belongs to (should be set automatically)  
@@ -38,14 +38,14 @@ Then add one more menu item with link to your site and name it Support, for exam
 
 After both (or more) items are added it should look like this:
 
-![Dolphin U page add](https://github.com/boonex/dolphin-vendor-test/raw/master/images/menu-items-grid.png)
+![Dolphin U menu items list](https://github.com/boonex/dolphin-vendor-test/raw/master/images/menu-items-grid.png)
 
 Now we can create menu with this set of items. Go to:  
 _Studio > Developer > Select menu builder in the left vertical menu > Menus > click 'Add New Menu' Button_
 
 Enter the following values:
 
-![Dolphin U page add](https://github.com/boonex/dolphin-vendor-test/raw/master/images/menu-add.png)
+![Dolphin U adding menu](https://github.com/boonex/dolphin-vendor-test/raw/master/images/menu-add.png)
 
 **Name:** `vnd_test_actions` - internal menu name  
 **Module:** `Test` - our module name  
@@ -89,4 +89,4 @@ Since we added new block to the page, we need to re-export page into enable.sql 
 
 The final result should look like this:
 
-![Dolphin U page add](https://github.com/boonex/dolphin-vendor-test/raw/master/images/menu-final.png)
+![Dolphin U page with service and menu blocks](https://github.com/boonex/dolphin-vendor-test/raw/master/images/menu-final.png)
