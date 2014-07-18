@@ -49,7 +49,7 @@ Enter the following values:
 
 **Name:** `vnd_test_actions` - internal menu name  
 **Module:** `Test` - our module name  
-**Title:** `_vnd_test_menu_actions` - menu title to show in Studio (translated as 'Test Actions')
+**Title:** `_vnd_test_menu_actions` - menu title to show in Studio (translated as 'Test Actions')  
 **Set:** `_vnd_test_menu_set_actions` or `Test Actions` - if you reloaded language file already  
 **Style:** `Horizontal Buttons` - menu representation, some particular menu designs may only properly work in special places only  
 **Deletable:** _no_  
