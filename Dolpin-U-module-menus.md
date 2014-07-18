@@ -2,7 +2,9 @@ Menus in Dolphin U can have very different representation, it can be regular sit
 
 To create new menu we need to create new **menu set** first, then add menu items to it, then create new menu with just created menu set. Menu set is just a list of items, nothing else, while full menu is a combination of menu set (menu items), design, visibility settings and some other parameters.
 
-### We will add action like menu to the newly created page.  
+We will add action like menu to the single page in Test module.
+
+***
 
 Go to:  
 _Studio > Developer > Select menu builder in the left vertical menu > Sets > click 'Add New Set' Button_
@@ -56,6 +58,8 @@ TODO: menu-add.png
 
 Almost everything is done, only some last steps are needed.
 
+***
+
 Activate just added menu in the grid.
 
 Export menu to enable.sql and disable.sql files by clicking 'Export' button for the new menu in the grid and copy&paste SQL instructions from the popup.
@@ -77,7 +81,12 @@ _Studio > Developer > Page Builder > Test > select 'Test' page > click 'Add Bloc
 **Menu:** `Test Actions`  
 **Deletable:** _no_  
 
-Also it's better to move menu box to the top of page.
+Also it's better to move menu box to the top of the page.
 
 Since we added new block to the page, we need to re-export page into enable.sql and disable.sql files and replace old export code with new one to make menu block here by default after module install.
 
+***
+
+The final result should look like this:
+
+TODO: menu-final.png
