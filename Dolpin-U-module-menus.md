@@ -66,10 +66,10 @@ _Studio > Developer > Polyglot > click 'Restore' button for 'Test' module_
 Add menu block to the single page (which was added before) in our Test module:
 _Studio > Developer > Page Builder > Test > select 'Test' page > click 'Add Blocks' > Skeletons > Select 'Menu' block and click 'Add to Page' > click on just added menu block and change the following values in the form:_  
 
-**Title:** `_vnd_test_page_block_menu` - translated as 'Test Menu'
-**Layout:** `Content only`
-**Menu:** `Test Actions`
-**Deletable:** _no_
+**Title:** `_vnd_test_page_block_menu` - translated as 'Test Menu'  
+**Layout:** `Content only`  
+**Menu:** `Test Actions`  
+**Deletable:** _no_  
 
 Also it's better to move menu box to the top of page.
 
