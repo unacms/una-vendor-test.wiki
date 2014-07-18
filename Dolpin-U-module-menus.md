@@ -2,7 +2,7 @@ Menus in Dolphin U can have very different representation, it can be regular sit
 
 To create new menu we need to create new **menu set** first, then add menu items to it, then create new menu with just created menu set. Menu set is just a list of items, nothing else, while full menu is a combination of menu set (menu items), design, visibility settings and some other parameters.
 
-We will add action like menu to the single page in Test module.
+We will add action like menu to the single page in our Test module.
 
 ***
 
@@ -18,7 +18,7 @@ Enter the following values in the popup:
 **Title:** `_vnd_test_menu_set_actions` - menu set title to show in Studio (translated as 'Test Actions')  
 **Deletable:** _no_  
 
-Then click "0 items" link for just added menu set. There are menu items for out set there, since we have just added new set, there is no any item, so let's add some. Click "Add New Item" button and enter the following in popup:
+Then click "0 items" link for just added menu set. There are menu items for our set there, since we have just added new set, there is no any item, so let's add some. Click "Add New Item" button and enter the following in popup:
 
 ![Dolphin U page add](https://github.com/boonex/dolphin-vendor-test/raw/master/images/menu-item-add.png)
 
