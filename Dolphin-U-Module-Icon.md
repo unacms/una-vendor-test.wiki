@@ -8,7 +8,7 @@ For example if you insert some photo there it will look like this:
 
 ![Dolphin U icon sample](https://raw.githubusercontent.com/boonex/dolphin-vendor-test/master/images/icon-sample.png)
 
-After image is ready save it with the following names and sizes:
+After image is ready, save it with the following names and sizes:
 
 - template/images/icons/std-wi.png - 256x256px
 - template/images/icons/std-si.png - 128x128px
