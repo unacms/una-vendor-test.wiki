@@ -4,7 +4,7 @@ There is [PSD template file with the shape](https://github.com/boonex/dolphin-ve
 
 ![Dolphin U PSD file layers](https://raw.githubusercontent.com/boonex/dolphin-vendor-test/master/images/icon-layers.png)
 
-For example if you insert some photo there it will look like this:
+For example, if you insert some photo there, it will look like this:
 
 ![Dolphin U icon sample](https://raw.githubusercontent.com/boonex/dolphin-vendor-test/master/images/icon-sample.png)
 
