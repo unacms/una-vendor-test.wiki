@@ -1,4 +1,4 @@
-Dolphin U module icon has special shape, so we encourage all developers to keep this shape for their modules. 
+UNA module icon has special shape, so we encourage all developers to keep this shape for their modules. 
 
 There is [PSD template file with the shape](https://github.com/boonex/trident-vendor-test/raw/master/std-icon-template.psd), so you can use it for your own icon, just place your own graphic in "CANVAS" folder in PSD file layers:
 
