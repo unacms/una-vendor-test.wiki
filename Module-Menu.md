@@ -1,4 +1,4 @@
-Menus in Dolphin U can have very different representation, it can be regular site menus, action buttons, popups with some choice, it can be with icons or not, be vertical or horizontal. There are more than 10 different menu layouts available by default. 
+Menus in UNA can have very different representation, it can be regular site menus, action buttons, popups with some choice, it can be with icons or not, be vertical or horizontal. There are more than 10 different menu layouts available by default. 
 
 To create new menu we need to create new **menu set** first, then add menu items to it, then create new menu with just created menu set. Menu set is just a list of items, nothing else, while full menu is a combination of menu set (menu items), design, visibility settings and some other parameters.
 
