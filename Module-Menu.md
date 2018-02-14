@@ -7,7 +7,7 @@ We will add action like menu to the single page in our Test module.
 ***
 
 Go to:  
-_Studio > Navigation > Select sets in the left vertical menu > click 'Add New Set' Button_
+_Studio > Navigation > Select Sets in the left vertical menu > click 'Add New Set' Button_
 
 Enter the following values in the popup:
 
