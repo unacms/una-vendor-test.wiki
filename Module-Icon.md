@@ -28,7 +28,7 @@ After image is ready, save it with the following names and sizes:
 
 You need only one icon for SVG format. Please use the same shape as in PNG, here is sample SVG source code with the proper shape, you can use some SVG editor to add your icon inside it:
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <svg width="606px" height="606px" viewBox="0 0 606 606" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
     <defs>
