@@ -1,11 +1,11 @@
-UNA module icon has special shape, so we encourage all developers to keep this shape for their modules. You can use PNG format and SVG for this icon.
-
 There are some standards in UNA icons, we encourage everyone to use the same principles:
 - use proper shape
 - use orange background color for profile based modules
 - use green background color for content modules modules
 - use grey background color for utility modules
 - use original vector logo for service integration modules 
+
+You can use PNG and SVG image formats for UNA module icon.
 
 ## 1. PNG Format
 
