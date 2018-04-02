@@ -24,7 +24,7 @@ After image is ready, save it with the following names and sizes:
 - template/images/icons/std-pi.png - 64x64px
 - template/images/icons/std-mi.png - 64x64px
 
-## 1. SVG Format
+## 2. SVG Format
 
 You need only one icon for SVG format. Please use the same shape as in PNG, here is sample SVG source code with the proper shape, you can use some SVG editor to add your icon inside it:
 
